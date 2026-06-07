@@ -1,0 +1,1051 @@
+	
+info	
+_postman_id	"3867f6a5-eff9-41a5-880f-eb563ebb4cc7"
+name	"api"
+schema	"https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+_exporter_id	"52792322"
+_collection_link	"https://go.postman.co/collection/52792322-3867f6a5-eff9-41a5-880f-eb563ebb4cc7?source=collection_link"
+item	
+0	{ name: "Post user", request: {…}, response: (1)[…] }
+1	
+name	"Get users"
+protocolProfileBehavior	
+disableBodyPruning	true
+request	
+method	"GET"
+header	[]
+body	
+mode	"raw"
+raw	""
+url	
+raw	"http://localhost:3000/users"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"users"
+response	
+0	
+name	"Get users"
+originalRequest	
+method	"GET"
+header	[]
+body	
+mode	"raw"
+raw	""
+url	
+raw	"http://localhost:3000/users"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"users"
+status	"OK"
+code	200
+_postman_previewlanguage	null
+header	
+0	
+key	"x-frame-options"
+value	"SAMEORIGIN"
+1	
+key	"x-xss-protection"
+value	"0"
+2	
+key	"x-content-type-options"
+value	"nosniff"
+3	
+key	"x-permitted-cross-domain-policies"
+value	"none"
+4	
+key	"referrer-policy"
+value	"strict-origin-when-cross-origin"
+5	
+key	"content-type"
+value	"application/json; charset=utf-8"
+6	
+key	"vary"
+value	"Accept"
+7	
+key	"etag"
+value	'W/"64890550f830dc610039485ba965055c"'
+8	
+key	"cache-control"
+value	"max-age=0, private, must-revalidate"
+9	
+key	"x-request-id"
+value	"16c2d3ae-195c-476f-9e32-f9109bba1a8b"
+10	
+key	"x-runtime"
+value	"0.004256"
+11	
+key	"server-timing"
+value	"start_processing.action_controller;dur=0.02, sql.active_record;dur=0.13, instantiation.active_record;dur=0.06, process_action.action_controller;dur=1.89"
+12	
+key	"content-length"
+value	"419"
+cookie	[]
+body	'[\n    {\n        "id": 3,\n        "created_at": "2026-06-07T12:43:32.050Z",\n        "email": "alice@example.com",\n        "name": "Alice Creator",\n        "updated_at": "2026-06-07T12:43:32.050Z"\n    },\n    {\n        "id": 4,\n        "created_at": "2026-06-07T12:43:32.059Z",\n        "email": "bob@example.com",\n        "name": "Bob Creator",\n        "updated_at": "2026-06-07T12:43:32.059Z"\n    },\n    {\n        "id": 6,\n        "created_at": "2026-06-07T13:40:08.458Z",\n        "email": "gerges@example.com",\n        "name": "Gerges Youssef",\n        "updated_at": "2026-06-07T13:40:08.458Z"\n    }\n]'
+2	
+name	"Get one user"
+protocolProfileBehavior	
+disableBodyPruning	true
+request	
+method	"GET"
+header	[]
+body	
+mode	"raw"
+raw	""
+url	
+raw	"http://localhost:3000/users/5"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"users"
+1	"5"
+response	
+0	
+name	"Get one user"
+originalRequest	
+method	"GET"
+header	[]
+body	
+mode	"raw"
+raw	""
+url	
+raw	"http://localhost:3000/users/6"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"users"
+1	"6"
+status	"OK"
+code	200
+_postman_previewlanguage	null
+header	
+0	
+key	"x-frame-options"
+value	"SAMEORIGIN"
+1	
+key	"x-xss-protection"
+value	"0"
+2	
+key	"x-content-type-options"
+value	"nosniff"
+3	
+key	"x-permitted-cross-domain-policies"
+value	"none"
+4	
+key	"referrer-policy"
+value	"strict-origin-when-cross-origin"
+5	
+key	"content-type"
+value	"application/json; charset=utf-8"
+6	
+key	"vary"
+value	"Accept"
+7	
+key	"etag"
+value	'W/"a61a49003d2b4ca9244c1164ae97f74d"'
+8	
+key	"cache-control"
+value	"max-age=0, private, must-revalidate"
+9	
+key	"x-request-id"
+value	"516c4a84-b15d-497e-ba97-f375cd71e6cd"
+10	
+key	"x-runtime"
+value	"0.002891"
+11	
+key	"server-timing"
+value	"start_processing.action_controller;dur=0.01, sql.active_record;dur=0.16, instantiation.active_record;dur=0.04, process_action.action_controller;dur=1.51"
+12	
+key	"content-length"
+value	"141"
+cookie	[]
+body	'{\n    "id": 6,\n    "created_at": "2026-06-07T13:40:08.458Z",\n    "email": "gerges@example.com",\n    "name": "Gerges Youssef",\n    "updated_at": "2026-06-07T13:40:08.458Z"\n}'
+3	
+name	"Delete user"
+request	
+method	"DELETE"
+header	[]
+body	
+mode	"raw"
+raw	""
+url	
+raw	"http://localhost:3000/users/5"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"users"
+1	"5"
+response	
+0	
+name	"Delete user"
+originalRequest	
+method	"DELETE"
+header	[]
+body	
+mode	"raw"
+raw	""
+url	
+raw	"http://localhost:3000/users/6"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"users"
+1	"6"
+status	"No Content"
+code	204
+_postman_previewlanguage	null
+header	
+0	
+key	"x-frame-options"
+value	"SAMEORIGIN"
+1	
+key	"x-xss-protection"
+value	"0"
+2	
+key	"x-content-type-options"
+value	"nosniff"
+3	
+key	"x-permitted-cross-domain-policies"
+value	"none"
+4	
+key	"referrer-policy"
+value	"strict-origin-when-cross-origin"
+5	
+key	"cache-control"
+value	"no-cache"
+6	
+key	"x-request-id"
+value	"4bef822b-6ae9-4d72-84b9-e084599eda16"
+7	
+key	"x-runtime"
+value	"0.009445"
+8	
+key	"server-timing"
+value	"start_processing.action_controller;dur=0.01, sql.active_record;dur=2.41, instantiation.active_record;dur=0.03, start_transaction.active_record;dur=0.01, transaction.active_record;dur=5.08, process_action.action_controller;dur=8.23"
+cookie	[]
+body	null
+4	
+name	"Update user"
+request	
+method	"PATCH"
+header	[]
+body	
+mode	"raw"
+raw	'{\n  "user": {\n    "name": "updated Gerges",\n    "email": "gerges@example.com"\n  }\n}'
+options	
+raw	
+language	"json"
+url	
+raw	"http://localhost:3000/users/5"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"users"
+1	"5"
+response	
+0	
+name	"Update user"
+originalRequest	
+method	"PATCH"
+header	[]
+body	
+mode	"raw"
+raw	'{\n  "user": {\n    "name": "updated Gerges",\n    "email": "gerges@example.com"\n  }\n}'
+options	
+raw	{ language: "json" }
+url	
+raw	"http://localhost:3000/users/4"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"users"
+1	"4"
+status	"OK"
+code	200
+_postman_previewlanguage	null
+header	
+0	
+key	"x-frame-options"
+value	"SAMEORIGIN"
+1	
+key	"x-xss-protection"
+value	"0"
+2	
+key	"x-content-type-options"
+value	"nosniff"
+3	
+key	"x-permitted-cross-domain-policies"
+value	"none"
+4	
+key	"referrer-policy"
+value	"strict-origin-when-cross-origin"
+5	
+key	"content-type"
+value	"application/json; charset=utf-8"
+6	
+key	"vary"
+value	"Accept"
+7	
+key	"etag"
+value	'W/"9ad51795da4fb5943cd83ffe473654bd"'
+8	
+key	"cache-control"
+value	"max-age=0, private, must-revalidate"
+9	
+key	"x-request-id"
+value	"20c88a33-264a-40bf-b687-5e69a93c4ea0"
+10	
+key	"x-runtime"
+value	"0.007024"
+11	
+key	"server-timing"
+value	"start_processing.action_controller;dur=0.01, sql.active_record;dur=1.90, instantiation.active_record;dur=0.03, start_transaction.active_record;dur=0.01, transaction.active_record;dur=1.64, process_action.action_controller;dur=5.35"
+12	
+key	"content-length"
+value	"141"
+cookie	[]
+body	'{\n    "name": "updated Gerges",\n    "email": "gerges@example.com",\n    "id": 4,\n    "created_at": "2026-06-07T12:43:32.059Z",\n    "updated_at": "2026-06-07T13:41:57.111Z"\n}'
+5	
+name	"Create Post"
+request	
+method	"POST"
+header	[]
+body	
+mode	"raw"
+raw	'{\n  "post": {\n    "title": "New API Post",\n    "body": "This is a post created through the API.",\n    "creator_id": 4\n  }\n}'
+options	
+raw	
+language	"json"
+url	
+raw	"http://localhost:3000/posts"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"posts"
+response	
+0	
+name	"Create Post"
+originalRequest	
+method	"POST"
+header	[]
+body	
+mode	"raw"
+raw	'{\n  "post": {\n    "title": "New API Post",\n    "body": "This is a post created through the API.",\n    "creator_id": 4\n  }\n}'
+options	
+raw	{ language: "json" }
+url	
+raw	"http://localhost:3000/posts"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"posts"
+status	"Created"
+code	201
+_postman_previewlanguage	null
+header	
+0	
+key	"x-frame-options"
+value	"SAMEORIGIN"
+1	
+key	"x-xss-protection"
+value	"0"
+2	
+key	"x-content-type-options"
+value	"nosniff"
+3	
+key	"x-permitted-cross-domain-policies"
+value	"none"
+4	
+key	"referrer-policy"
+value	"strict-origin-when-cross-origin"
+5	
+key	"location"
+value	"http://localhost:3000/posts/5"
+6	
+key	"content-type"
+value	"application/json; charset=utf-8"
+7	
+key	"vary"
+value	"Accept"
+8	
+key	"etag"
+value	'W/"d8e002aa2c6088f9195cc188bf9b30b5"'
+9	
+key	"cache-control"
+value	"max-age=0, private, must-revalidate"
+10	
+key	"x-request-id"
+value	"f7ab8ebd-86b3-4147-918a-c531833277e4"
+11	
+key	"x-runtime"
+value	"0.013183"
+12	
+key	"server-timing"
+value	"start_processing.action_controller;dur=0.01, sql.active_record;dur=2.47, start_transaction.active_record;dur=0.01, instantiation.active_record;dur=0.05, transaction.active_record;dur=7.65, process_action.action_controller;dur=10.21"
+13	
+key	"content-length"
+value	"175"
+cookie	[]
+body	'{\n    "id": 5,\n    "body": "This is a post created through the API.",\n    "created_at": "2026-06-07T13:42:10.185Z",\n    "creator_id": 4,\n    "title": "New API Post",\n    "updated_at": "2026-06-07T13:42:10.185Z"\n}'
+6	
+name	"List all posts"
+protocolProfileBehavior	
+disableBodyPruning	true
+request	
+method	"GET"
+header	[]
+body	
+mode	"raw"
+raw	""
+options	
+raw	
+language	"json"
+url	
+raw	"http://localhost:3000/posts"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"posts"
+response	
+0	
+name	"List all posts"
+originalRequest	
+method	"GET"
+header	[]
+body	
+mode	"raw"
+raw	""
+options	
+raw	{ language: "json" }
+url	
+raw	"http://localhost:3000/posts"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"posts"
+status	"OK"
+code	200
+_postman_previewlanguage	null
+header	
+0	
+key	"x-frame-options"
+value	"SAMEORIGIN"
+1	
+key	"x-xss-protection"
+value	"0"
+2	
+key	"x-content-type-options"
+value	"nosniff"
+3	
+key	"x-permitted-cross-domain-policies"
+value	"none"
+4	
+key	"referrer-policy"
+value	"strict-origin-when-cross-origin"
+5	
+key	"content-type"
+value	"application/json; charset=utf-8"
+6	
+key	"vary"
+value	"Accept"
+7	
+key	"etag"
+value	'W/"5860aab98f60fda720fa2e9289004fa2"'
+8	
+key	"cache-control"
+value	"max-age=0, private, must-revalidate"
+9	
+key	"x-request-id"
+value	"c0410380-a6db-4659-a868-faec13bb2f62"
+10	
+key	"x-runtime"
+value	"0.006109"
+11	
+key	"server-timing"
+value	"start_processing.action_controller;dur=0.01, sql.active_record;dur=0.14, instantiation.active_record;dur=0.04, process_action.action_controller;dur=4.68"
+12	
+key	"content-length"
+value	"683"
+cookie	[]
+body	`[\n    {\n        "id": 1,\n        "body": "This is Alice's first post.",\n        "created_at": "2026-06-07T12:43:32.079Z",\n        "creator_id": 3,\n        "title": "Alice's First Post",\n        "updated_at": "2026-06-07T12:43:32.079Z"\n    },\n    {\n        "id": 2,\n        "body": "This is Bob's first post.",\n        "created_at": "2026-06-07T12:43:32.083Z",\n        "creator_id": 4,\n        "title": "Bob's First Post",\n        "updated_at": "2026-06-07T12:43:32.083Z"\n    },\n    {\n        "id": 3,\n        "body": "Another update from Alice.",\n        "created_at": "2026-06-07T12:43:32.089Z",\n        "creator_id": 3,\n        "title": "Alice's Second Post",\n        "updated_at": "2026-06-07T12:43:32.089Z"\n    },\n    {\n        "id": 5,\n        "body": "This is a post created through the API.",\n        "created_at": "2026-06-07T13:42:10.185Z",\n        "creator_id": 4,\n        "title": "New API Post",\n        "updated_at": "2026-06-07T13:42:10.185Z"\n    }\n]`
+7	
+name	"List one post"
+protocolProfileBehavior	
+disableBodyPruning	true
+request	
+method	"GET"
+header	[]
+body	
+mode	"raw"
+raw	""
+url	
+raw	"http://localhost:3000/posts/4"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"posts"
+1	"4"
+response	
+0	
+name	"List one post"
+originalRequest	
+method	"GET"
+header	[]
+body	
+mode	"raw"
+raw	""
+url	
+raw	"http://localhost:3000/posts/5"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"posts"
+1	"5"
+status	"OK"
+code	200
+_postman_previewlanguage	null
+header	
+0	
+key	"x-frame-options"
+value	"SAMEORIGIN"
+1	
+key	"x-xss-protection"
+value	"0"
+2	
+key	"x-content-type-options"
+value	"nosniff"
+3	
+key	"x-permitted-cross-domain-policies"
+value	"none"
+4	
+key	"referrer-policy"
+value	"strict-origin-when-cross-origin"
+5	
+key	"content-type"
+value	"application/json; charset=utf-8"
+6	
+key	"vary"
+value	"Accept"
+7	
+key	"etag"
+value	'W/"d8e002aa2c6088f9195cc188bf9b30b5"'
+8	
+key	"cache-control"
+value	"max-age=0, private, must-revalidate"
+9	
+key	"x-request-id"
+value	"eac98dd1-9d15-4ba0-873f-aeb7a15f056d"
+10	
+key	"x-runtime"
+value	"0.002921"
+11	
+key	"server-timing"
+value	"start_processing.action_controller;dur=0.01, sql.active_record;dur=0.10, instantiation.active_record;dur=0.04, process_action.action_controller;dur=1.50"
+12	
+key	"content-length"
+value	"175"
+cookie	[]
+body	'{\n    "id": 5,\n    "body": "This is a post created through the API.",\n    "created_at": "2026-06-07T13:42:10.185Z",\n    "creator_id": 4,\n    "title": "New API Post",\n    "updated_at": "2026-06-07T13:42:10.185Z"\n}'
+8	
+name	"Update Post"
+request	
+method	"PATCH"
+header	[]
+body	
+mode	"raw"
+raw	'{\n  "post": {\n    "title": "Updated API Post Title"\n  }\n}'
+options	
+raw	
+language	"json"
+url	
+raw	"http://localhost:3000/posts/4"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"posts"
+1	"4"
+response	
+0	
+name	"Update Post"
+originalRequest	
+method	"PATCH"
+header	[]
+body	
+mode	"raw"
+raw	'{\n  "post": {\n    "title": "Updated API Post Title"\n  }\n}'
+options	
+raw	{ language: "json" }
+url	
+raw	"http://localhost:3000/posts/5"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"posts"
+1	"5"
+status	"OK"
+code	200
+_postman_previewlanguage	null
+header	
+0	
+key	"x-frame-options"
+value	"SAMEORIGIN"
+1	
+key	"x-xss-protection"
+value	"0"
+2	
+key	"x-content-type-options"
+value	"nosniff"
+3	
+key	"x-permitted-cross-domain-policies"
+value	"none"
+4	
+key	"referrer-policy"
+value	"strict-origin-when-cross-origin"
+5	
+key	"content-type"
+value	"application/json; charset=utf-8"
+6	
+key	"vary"
+value	"Accept"
+7	
+key	"etag"
+value	'W/"21928f16f9fdc0757a446b31828cbcf0"'
+8	
+key	"cache-control"
+value	"max-age=0, private, must-revalidate"
+9	
+key	"x-request-id"
+value	"f8284ff0-91bd-4ffe-b237-08e4e9260124"
+10	
+key	"x-runtime"
+value	"0.007064"
+11	
+key	"server-timing"
+value	"start_processing.action_controller;dur=0.01, sql.active_record;dur=1.41, instantiation.active_record;dur=0.06, start_transaction.active_record;dur=0.03, transaction.active_record;dur=1.84, process_action.action_controller;dur=5.51"
+12	
+key	"content-length"
+value	"185"
+cookie	[]
+body	'{\n    "title": "Updated API Post Title",\n    "creator_id": 4,\n    "id": 5,\n    "body": "This is a post created through the API.",\n    "created_at": "2026-06-07T13:42:10.185Z",\n    "updated_at": "2026-06-07T13:42:59.655Z"\n}'
+9	
+name	"Delete Post"
+request	
+method	"DELETE"
+header	[]
+body	
+mode	"raw"
+raw	""
+options	
+raw	
+language	"json"
+url	
+raw	"http://localhost:3000/posts/4"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"posts"
+1	"4"
+response	
+0	
+name	"Delete Post"
+originalRequest	
+method	"DELETE"
+header	[]
+body	
+mode	"raw"
+raw	""
+options	
+raw	{ language: "json" }
+url	
+raw	"http://localhost:3000/posts/3"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"posts"
+1	"3"
+status	"No Content"
+code	204
+_postman_previewlanguage	null
+header	
+0	
+key	"x-frame-options"
+value	"SAMEORIGIN"
+1	
+key	"x-xss-protection"
+value	"0"
+2	
+key	"x-content-type-options"
+value	"nosniff"
+3	
+key	"x-permitted-cross-domain-policies"
+value	"none"
+4	
+key	"referrer-policy"
+value	"strict-origin-when-cross-origin"
+5	
+key	"cache-control"
+value	"no-cache"
+6	
+key	"x-request-id"
+value	"79f2fb32-c0fa-42bd-a583-8a394aa32f47"
+7	
+key	"x-runtime"
+value	"0.035993"
+8	
+key	"server-timing"
+value	"start_processing.action_controller;dur=0.01, sql.active_record;dur=5.12, instantiation.active_record;dur=1.09, start_transaction.active_record;dur=0.01, transaction.active_record;dur=22.45, process_action.action_controller;dur=30.68"
+cookie	[]
+body	null
+10	
+name	"Create Editor"
+request	
+method	"POST"
+header	[]
+body	
+mode	"raw"
+raw	'{\n  "editor": {\n    "name": "First Editor",\n    "email": "first@example.com"\n  }\n}'
+options	
+raw	
+language	"json"
+url	
+raw	"http://localhost:3000/editors"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"editors"
+response	
+0	
+name	"Create Editor"
+originalRequest	
+method	"POST"
+header	[]
+body	
+mode	"raw"
+raw	'{\n  "editor": {\n    "name": "First Editor",\n    "email": "first@example.com"\n  }\n}'
+options	
+raw	{ language: "json" }
+url	
+raw	"http://localhost:3000/editors"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"editors"
+status	"Created"
+code	201
+_postman_previewlanguage	null
+header	
+0	
+key	"x-frame-options"
+value	"SAMEORIGIN"
+1	
+key	"x-xss-protection"
+value	"0"
+2	
+key	"x-content-type-options"
+value	"nosniff"
+3	
+key	"x-permitted-cross-domain-policies"
+value	"none"
+4	
+key	"referrer-policy"
+value	"strict-origin-when-cross-origin"
+5	
+key	"location"
+value	"http://localhost:3000/editors/8"
+6	
+key	"content-type"
+value	"application/json; charset=utf-8"
+7	
+key	"vary"
+value	"Accept"
+8	
+key	"etag"
+value	'W/"1bf7ec357b5ea6cdb57643dfd47772e0"'
+9	
+key	"cache-control"
+value	"max-age=0, private, must-revalidate"
+10	
+key	"x-request-id"
+value	"d4d2c851-aab0-429b-b024-41821f4245c8"
+11	
+key	"x-runtime"
+value	"0.056467"
+12	
+key	"server-timing"
+value	"start_processing.action_controller;dur=0.02, sql.active_record;dur=39.75, start_transaction.active_record;dur=0.03, transaction.active_record;dur=7.83, process_action.action_controller;dur=53.89"
+13	
+key	"content-length"
+value	"138"
+cookie	[]
+body	'{\n    "id": 8,\n    "created_at": "2026-06-07T13:43:43.261Z",\n    "email": "first@example.com",\n    "name": "First Editor",\n    "updated_at": "2026-06-07T13:43:43.261Z"\n}'
+11	
+name	"List all editors"
+request	
+method	"GET"
+header	[]
+url	
+raw	"http://localhost:3000/editors"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"editors"
+response	
+0	
+name	"List all editors"
+originalRequest	
+method	"GET"
+header	[]
+url	
+raw	"http://localhost:3000/editors"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"editors"
+status	"OK"
+code	200
+_postman_previewlanguage	null
+header	
+0	
+key	"x-frame-options"
+value	"SAMEORIGIN"
+1	
+key	"x-xss-protection"
+value	"0"
+2	
+key	"x-content-type-options"
+value	"nosniff"
+3	
+key	"x-permitted-cross-domain-policies"
+value	"none"
+4	
+key	"referrer-policy"
+value	"strict-origin-when-cross-origin"
+5	
+key	"content-type"
+value	"application/json; charset=utf-8"
+6	
+key	"vary"
+value	"Accept"
+7	
+key	"etag"
+value	'W/"8d41f88b760c0d4e5317db925e05fa3e"'
+8	
+key	"cache-control"
+value	"max-age=0, private, must-revalidate"
+9	
+key	"x-request-id"
+value	"afbc2ef3-1945-4c77-a65a-d50c05d8fcc5"
+10	
+key	"x-runtime"
+value	"0.003438"
+11	
+key	"server-timing"
+value	"start_processing.action_controller;dur=0.01, sql.active_record;dur=0.12, instantiation.active_record;dur=0.20, process_action.action_controller;dur=1.81"
+12	
+key	"content-length"
+value	"557"
+cookie	[]
+body	'[\n    {\n        "id": 5,\n        "created_at": "2026-06-07T12:43:32.067Z",\n        "email": "evan@example.com",\n        "name": "Evan Editor",\n        "updated_at": "2026-06-07T12:43:32.067Z"\n    },\n    {\n        "id": 6,\n        "created_at": "2026-06-07T12:43:32.071Z",\n        "email": "olivia@example.com",\n        "name": "Olivia Editor",\n        "updated_at": "2026-06-07T12:43:32.071Z"\n    },\n    {\n        "id": 7,\n        "created_at": "2026-06-07T13:23:15.725Z",\n        "email": "first@example.com",\n        "name": "First Editor",\n        "updated_at": "2026-06-07T13:23:15.725Z"\n    },\n    {\n        "id": 8,\n        "created_at": "2026-06-07T13:43:43.261Z",\n        "email": "first@example.com",\n        "name": "First Editor",\n        "updated_at": "2026-06-07T13:43:43.261Z"\n    }\n]'
+12	
+name	"Update Editor"
+request	
+method	"PATCH"
+header	[]
+body	
+mode	"raw"
+raw	'{\n  "editor": {\n    "name": "Editor Updated"\n  }\n}'
+options	
+raw	
+language	"json"
+url	
+raw	"http://localhost:3000/editors/4"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"editors"
+1	"4"
+response	
+0	
+name	"Update Editor"
+originalRequest	
+method	"PATCH"
+header	[]
+body	
+mode	"raw"
+raw	'{\n  "editor": {\n    "name": "Editor Updated"\n  }\n}'
+options	
+raw	{ language: "json" }
+url	
+raw	"http://localhost:3000/editors/5"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"editors"
+1	"5"
+status	"OK"
+code	200
+_postman_previewlanguage	null
+header	
+0	
+key	"x-frame-options"
+value	"SAMEORIGIN"
+1	
+key	"x-xss-protection"
+value	"0"
+2	
+key	"x-content-type-options"
+value	"nosniff"
+3	
+key	"x-permitted-cross-domain-policies"
+value	"none"
+4	
+key	"referrer-policy"
+value	"strict-origin-when-cross-origin"
+5	
+key	"content-type"
+value	"application/json; charset=utf-8"
+6	
+key	"vary"
+value	"Accept"
+7	
+key	"etag"
+value	'W/"694a33c8be6be4c21652e31d7a3a611c"'
+8	
+key	"cache-control"
+value	"max-age=0, private, must-revalidate"
+9	
+key	"x-request-id"
+value	"f2bfc2c0-5389-4224-a741-1dd1b6da70f4"
+10	
+key	"x-runtime"
+value	"0.007715"
+11	
+key	"server-timing"
+value	"start_processing.action_controller;dur=0.01, sql.active_record;dur=1.38, instantiation.active_record;dur=0.06, start_transaction.active_record;dur=0.01, transaction.active_record;dur=2.01, process_action.action_controller;dur=6.07"
+12	
+key	"content-length"
+value	"139"
+cookie	[]
+body	'{\n    "name": "Editor Updated",\n    "id": 5,\n    "created_at": "2026-06-07T12:43:32.067Z",\n    "email": "evan@example.com",\n    "updated_at": "2026-06-07T13:44:08.508Z"\n}'
+13	
+name	"Delete editor"
+request	
+method	"DELETE"
+header	[]
+body	
+mode	"raw"
+raw	""
+options	
+raw	
+language	"json"
+url	
+raw	"http://localhost:3000/editors/4"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"editors"
+1	"4"
+response	
+0	
+name	"Delete editor"
+originalRequest	
+method	"DELETE"
+header	[]
+body	
+mode	"raw"
+raw	""
+options	
+raw	{ language: "json" }
+url	
+raw	"http://localhost:3000/editors/5"
+protocol	"http"
+host	
+0	"localhost"
+port	"3000"
+path	
+0	"editors"
+1	"5"
+status	"No Content"
+code	204
+_postman_previewlanguage	null
+header	
+0	
+key	"x-frame-options"
+value	"SAMEORIGIN"
+1	
+key	"x-xss-protection"
+value	"0"
+2	
+key	"x-content-type-options"
+value	"nosniff"
+3	
+key	"x-permitted-cross-domain-policies"
+value	"none"
+4	
+key	"referrer-policy"
+value	"strict-origin-when-cross-origin"
+5	
+key	"cache-control"
+value	"no-cache"
+6	
+key	"x-request-id"
+value	"b3fdde44-ad9c-4679-a862-a7411027a014"
+7	
+key	"x-runtime"
+value	"0.014253"
+8	
+key	"server-timing"
+value	"start_processing.action_controller;dur=0.01, sql.active_record;dur=1.86, instantiation.active_record;dur=0.12, start_transaction.active_record;dur=0.01, transaction.active_record;dur=8.33, process_action.action_controller;dur=12.28"
+cookie	[]
+body	null
